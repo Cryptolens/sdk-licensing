@@ -1,6 +1,10 @@
-# Offline SDK Licensing (.NET)
+# Devolens Offline Licensing for .NET SDKs
 
-This repo contains tools & docs to protect an SDK that targets .NET (including .NET Framework, .NET Core, Mono, Unity, .NET Standard, and more). Basics of SDK licensing in Cryptolens is covered in [this article](https://help.cryptolens.io/licensing-models/sdk-licensing). The technique described here is different from the original tutorial, and the focus is on supporting offline environments (i.e. end users do not need to contact the server to verify the license). It is also more secure since developers need to explicitly specify which applications will use the SDK.
+[Devolens](https://devolens.com/) (formerly Cryptolens) helps you license a .NET library or SDK that other developers use in their applications.
+
+For example, if you sell a charting library, a developer can register the application that will use it. When a customer runs that application, your library can verify the license locally, even on a computer without internet access.
+
+This repository includes tools and instructions for .NET Framework, .NET Core, Mono, Unity and .NET Standard. The [SDK licensing guide](https://help.cryptolens.io/licensing-models/sdk-licensing) covers the basics. The approach here requires developers to specify which applications will use your SDK.
 
 ## Clarification of terms
 
